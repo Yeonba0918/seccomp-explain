@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seccomp-explain"
+version = "0.1.0"
+description = "Explain seccomp-tools dumps in CTF pwn terms."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Yeonba0918"}
+]
+keywords = ["ctf", "pwn", "seccomp", "sandbox", "syscall"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Topic :: Software Development :: Debuggers",
+]
+
+[project.scripts]
+seccomp-explain = "seccomp_explain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
